@@ -11,7 +11,7 @@ authors:
   - "L. Venkata Subramaniam"
   - "David Kremer Garcia"
   - "Juan Cruz-Benito"
-abstract: "Systems/techniques that facilitate artificially intelligent transpilation of quantum circuits are provided. In various embodiments, a system comprising a memory and a processor can execute computer-executable components that include an input component, which can generate a circuit representation of a quantum circuit, and a learning component, which can generate a transpiled version of the quantum circuit by executing a reinforcement learning model on the circuit representation. The system can also be implemented as a computer-implemented method or a computer program product."
+abstract: "Systems/techniques that facilitate artificially intelligent transpilation of quantum circuits for quantum computing are provided. In various embodiments, a system can comprise a memory that can store computer executable components. In various embodiments, the system can further comprise a processor that can execute the computer executable components stored in the memory. In various aspects, the computer executable components can comprise an input component that can generate a circuit representation of a quantum circuit. In various embodiments, the computer executable components can further comprise a learning component that can generate, via a reinforcement learning model, a transpiled circuit of the quantum circuit based on the circuit representation."
 publication_types:
   - "patent"
 selected: false
